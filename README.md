@@ -30,7 +30,7 @@ cd StoPudovDАdut
 
 ### 2. Установка зависимостей
 ```bash
-pip install -r src/requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 3. Настройка базы данных PostgreSQL
@@ -135,8 +135,9 @@ StoPudovDАdut/
     ├── database.py            # Работа с PostgreSQL
     ├── vk_client.py           # Клиент VK API
     ├── check_group.py         # Проверка настроек группы
-    ├── requirements.txt       # Зависимости Python
     └── bot.log               # Логи (создается автоматически)
+├── README.md                 # Описание программы
+├── requirements.txt          # Зависимости Python
 ```
 
 ## 🔧 Технические детали
